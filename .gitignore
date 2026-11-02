@@ -47,3 +47,8 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# Large model results
+code/PG_fit2/result_pH_N_amount_P_unlimite_lesswzy_back_fit.RDS
+results/primary_results/alpha_posterior_pH_N_amount_P_pHlm_unlimite_lesswzy_back.RDS
+results/primary_results/alpha_posterior_pH_N_amount_P_pHnl7_unlimite_lesswzy_back.RDS
